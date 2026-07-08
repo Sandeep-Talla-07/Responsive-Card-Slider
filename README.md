@@ -101,3 +101,9 @@ Example:
 **Sandeep**
 
 If you found this project useful, feel free to ⭐ the repository.
+
+## 📸 Screenshots
+
+### Desktop View
+
+![Desktop View](Screenshots/desktop.png)
