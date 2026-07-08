@@ -1,0 +1,224 @@
+/* Import google fonts */
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Orbitron:wght@400..900&family=Playfair+Display:wght@400..900&family=Pliant:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Slab:wght@100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(45deg, rgb(178, 98, 98), rgb(52, 52, 119));
+}
+
+.card-wrapper {
+  max-width: 1100px;
+  margin: 0 60px 35px;
+  overflow: hidden;
+  padding: 20px 10px;
+}
+
+a {
+  color: whitesmoke;
+  /* list-style: none; */
+}
+
+.card-list .card-item {
+  list-style: none;
+}
+
+.card-list .card-item .card-link {
+  display: block;
+  user-select: none;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 18px;
+  border-radius: 15px;
+  text-decoration: none;
+  border: 2px solid transparent;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.05);
+  transition: 0.2s ease;
+}
+
+.card-list .card-item .card-link:active {
+  cursor: grabbing;
+}
+
+.card-list .card-item .card-link:hover {
+  border-color: #0a1749;
+}
+
+.card-list .card-link .card-image {
+  width: 100%;
+  aspect-ratio: 16/16;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card-list .card-link .badge {
+  color: #5372f0;
+  background: #dde4ff;
+  padding: 8px 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin: 16px 0 18px;
+  width: fit-content;
+  border-radius: 50px;
+}
+
+.card-list .card-link .badge.swagger {
+  color: #b33485;
+  background: #f7dff5;
+}
+
+.card-list .card-link .badge.innocent {
+  color: #b25a2b;
+  background: #ffe3d2;
+}
+
+.card-list .card-link .badge.depression {
+  color: #205c20;
+  background: #d6f8d6;
+}
+
+.card-list .card-link .badge.sad {
+  color: #656404;
+  background: #fff3cd;
+}
+
+.card-list .card-link .card-title {
+  font-size: 1.19rem;
+  color: #1d1919;
+  font-weight: 600;
+}
+
+.card-list .card-link .card-button {
+  height: 35px;
+  width: 35px;
+  background: none;
+  border-radius: 50%;
+  margin: 30px 0 5px;
+  cursor: pointer;
+  color: #788de3;
+  border: 2px solid #dde4ff;
+  transform: rotate(-45deg);
+  transition: 0.4s ease;
+}
+
+.card-button {
+  transition: 0.4s;
+}
+
+.card-link:hover .card-button {
+  transform: rotate(0deg) scale(1.15);
+}
+.card-title {
+  line-height: 1.5;
+  letter-spacing: 0.4px;
+}
+.card-image {
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* .card-list .card-link:hover .card-button {
+  color: #788de3;
+  background: #dde4ff;
+} */
+.card-link:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+.image-wrapper {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.card-image {
+  transition: 0.5s;
+}
+
+.card-link:hover .card-image {
+  transform: scale(1.1);
+}
+.card-wrapper .swiper-pagination-bullet {
+  height: 13px;
+  width: 13px;
+  opacity: 0.5;
+  background: #dde4ff;
+}
+
+.card-wrapper .swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+.card-wrapper .swiper-slide-button {
+  color: #788de3;
+  margin-top: -35px;
+}
+
+/* .swiper-slide-button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+} */
+
+.image-wrapper {
+  position: relative;
+}
+
+.image-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+}
+
+@media screen and (max-width: 768px) {
+  .card-wrapper {
+    margin: 0 10px 25px;
+  }
+
+  .card-wrapper .swiper-slide-button {
+    display: none;
+  }
+}
+
+.card-item {
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card-link {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
